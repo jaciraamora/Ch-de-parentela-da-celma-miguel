@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>convite - cha de panela da Celma Miguel</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-1: #fce9ee;
+      --bg-2: #fde7ee;
+      --accent: #b2184a;
+      --accent-2: #e64b8a;
+      --muted: #6d1630;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+      color: #52132a;
+    }
+
+    main{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+
+    .card{
+      width:100%;
+      height:100vh;
+      padding:40px 20px;
+      text-align:center;
+      box-sizing:border-box;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .name{
+      font-family: "Great Vibes", cursive;
+      font-size:80px;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .years{
+      font-family: "Great Vibes", cursive;
+      font-size:50px;
+      color: var(--accent-2);
+      margin: 10px 0 20px;
+      display:block;
+    }
+
+    .tagline{
+      color: #7a233f;
+      font-weight: 400;
+      margin-bottom:30px;
+      font-size:18px;
+    }
+
+    .date-row{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:20px;
+      margin: 20px 0 30px;
+    }
+
+    .date-box{
+      border: 2px solid var(--accent-2);
+      border-radius:10px;
+      padding:16px;
+      flex:1;
+      text-transform:uppercase;
+      font-weight:700;
+      color: var(--muted);
+      font-size:16px;
+    }
+
+    .date-box small{
+      font-weight:300;
+      font-size:14px;
+      color: #c94d79;
+      display:block;
+      margin-top:6px;
+    }
+
+    .date-circle{
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      border:2px solid var(--accent-2);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: #fde9ef;
+      font-weight:800;
+      color: var(--accent);
+      font-size:42px;
+    }
+
+    .address{
+      margin-top:20px;
+      font-size:16px;
+      color:#7a233f;
+      font-weight:500;
+    }
+
+    .icons{
+      display:flex;
+      gap:30px;
+      justify-content:center;
+      margin:40px 0 20px;
+      flex-wrap:wrap;
+    }
+
+    .action{
+      width:100px;
+      text-align:center;
+      font-weight:600;
+      color:var(--muted);
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    .action .round{
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      background: linear-gradient(180deg, rgba(177,20,74,0.95), rgba(197,51,105,0.95));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      margin:0 auto 10px;
+      box-shadow: 0 8px 24px rgba(177,20,74,0.12);
+    }
+
+    .action svg{
+      width:44px;
+      height:44px;
+      fill:none;
+      stroke: #fde9ef;
+      stroke-width:2.2;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+
+    .label{
+      font-size:12px;
+      margin-top:6px;
+      color:#961a44;
+      font-weight:700;
+    }
+
+    .click-note{
+      margin-top:20px;
+      font-weight:700;
+      text-decoration:underline;
+      color: var(--accent-2);
+      font-size:15px;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div class="card">
+      <h1 class="name">Samira</h1>
+      <span class="years">15 anos</span>
+
+      <p class="tagline">Neste dia especial, sua presença é<br>mais que importante!</p>
+
+      <div class="date-row">
+        <div class="date-box">
+          Sábado
+          <small>19h30</small>
+        </div>
+
+        <div class="date-circle">12</div>
+
+        <div class="date-box">
+          Novembro
+          <small>2022</small>
+        </div>
+      </div>
+
+      <div class="address">Catetão-junto as bombas da sonangol</div>
+
+      <div class="icons">
+        <!-- Lista de presentes -->
+        <a class="action" href="https://amorastudio-listadepresentes.netlify.app/" target="_blank">
+          <div class="round">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="7" width="20" height="13" rx="1.5"></rect>
+              <path d="M12 7v13"></path>
+              <path d="M12 7c0-2.21 1.79-4 4-4 1.65 0 3 1.35 3 3 0 1.66-1.34 3-3 3h-4z"></path>
+              <path d="M12 7c0-2.21-1.79-4-4-4-1.65 0-3 1.35-3 3 0 1.66 1.34 3 3 3h4z"></path>
+            </svg>
+          </div>
+          <div class="label">LISTA DE<br>PRESENTES</div>
+        </a>
+
+        <!-- Confirmar presença (WhatsApp) -->
+        <a class="action" href="https://wa.me/244922713439?text=Olá!%20Gostaria%20de%20confirmar%20minha%20presença%20na%20festa%20da%20Samira." target="_blank">
+          <div class="round">
+            <svg viewBox="0 0 24 24">
+              <path d="M20.8 6.6c-1.4-2-4.8-2.3-6.6-.6L12 8 9.8 6c-2-1.7-5.2-1.4-6.6.6-1.6 2.4-.7 6 2 8.5L12 21l6.8-6c2.7-2.5 3.6-6.1 2-8.4z"></path>
+            </svg>
+          </div>
+          <div class="label">CONFIRMAR<br>PRESENÇA</div>
+        </a>
+
+        <!-- Endereço no mapa -->
+        <a class="action" href="https://maps.app.goo.gl/kXFWRue9J8FxF8G57?g_st=ipc" target="_blank">
+          <div class="round">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7z"></path>
+              <circle cx="12" cy="9" r="2.2"></circle>
+            </svg>
+          </div>
+          <div class="label">ENDEREÇO<br>NO MAPA</div>
+        </a>
+      </div>
+
+      <div class="click-note">Clique nos ícones para interagir.</div>
+    </div>
+  </main>
+
+</body>
+</html>
